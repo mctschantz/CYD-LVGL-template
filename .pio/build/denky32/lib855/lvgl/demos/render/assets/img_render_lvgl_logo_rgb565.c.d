@@ -1,0 +1,645 @@
+.pio/build/denky32/lib855/lvgl/demos/render/assets/img_render_lvgl_logo_rgb565.c.o: \
+ .pio/libdeps/denky32/lvgl/src/demos/render/assets/img_render_lvgl_logo_rgb565.c \
+ .pio/libdeps/denky32/lvgl/lvgl.h .pio/libdeps/denky32/lvgl/lv_version.h \
+ .pio/libdeps/denky32/lvgl/src/lv_init.h \
+ .pio/libdeps/denky32/lvgl/src/lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/lv_conf_kconfig.h \
+ C:/Users/mctsc/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/dio_qspi/include/sdkconfig.h \
+ C:/Users/mctsc/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/include/esp_common/include/esp_attr.h \
+ .pio/libdeps/denky32/lvgl/src/../../lv_conf.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/lv_mem.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/lv_string.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/lv_string.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/lv_sprintf.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_log.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_timer.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../tick/lv_tick.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../tick/../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../tick/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_ll.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_math.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_array.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_async.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_anim_timeline.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_anim.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_math.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_timer.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_profiler_builtin.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_rb.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_assert.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_log.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../stdlib/lv_mem.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_utils.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/lv_draw_buf.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_area.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_math.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_assert.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_palette.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../misc/lv_color_op.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../stdlib/lv_string.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/lv_image_dsc.h \
+ .pio/libdeps/denky32/lvgl/src/misc/../draw/../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/tick/lv_tick.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/core/../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_style.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/../font/lv_font.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/../font/lv_symbol_def.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\draw\lv_draw_buf.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_area.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\cache\lv_cache.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\cache\lv_cache_entry.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\osal\lv_os.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_types.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\osal\lv_os_none.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_types.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\cache\lv_cache_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\cache\lv_cache_lru_rb.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\cache\lv_image_cache.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\cache\lv_image_header_cache.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_anim.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_text.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/../stdlib/lv_sprintf.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_assert.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_bidi.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/../layouts/lv_layout.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/../layouts/flex/lv_flex.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/../layouts/grid/lv_grid.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_style_gen.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_assert.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_tree.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_anim.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../misc/lv_timer.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../misc/lv_event.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../misc/lv_types.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../misc/lv_array.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../draw/lv_draw.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_types.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_style.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_text.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_profiler.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_matrix.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../draw/lv_image_decoder.h \
+ .pio/libdeps/denky32/lvgl/src/core/../display/../draw/lv_draw_buf.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_fs.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_types.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_area.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\cache\lv_cache.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\osal\lv_os.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_pos.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_scroll.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_style.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_bidi.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_style_gen.h \
+ .pio/libdeps/denky32/lvgl/src/core/../core/lv_obj_style.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_draw.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_rect.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/../misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/../misc/lv_style.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/lv_draw_sw_gradient.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/../../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/../../misc/lv_style.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_label.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_rect.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/../misc/lv_bidi.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/../misc/lv_text.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_image.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_image_decoder.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_buf.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_line.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_arc.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_class.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_property.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_event.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_event.h \
+ .pio/libdeps/denky32/lvgl/src/core/../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/core/../indev/../core/lv_group.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_types.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_ll.h \
+ .pio/libdeps/denky32/lvgl/src/core/../indev/../misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/core/../indev/../misc/lv_timer.h \
+ .pio/libdeps/denky32/lvgl/src/core/../indev/../misc/lv_event.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_group.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_group.h \
+ .pio/libdeps/denky32/lvgl/src/indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_refr.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/font/lv_font.h \
+ .pio/libdeps/denky32/lvgl/src/font/lv_binfont_loader.h \
+ .pio/libdeps/denky32/lvgl/src/font/lv_font_fmt_txt.h \
+ .pio/libdeps/denky32/lvgl/src/font/lv_font.h \
+ .pio/libdeps/denky32/lvgl/src/font/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/animimage/lv_animimage.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/animimage/../image/lv_image.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_fs.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\draw\lv_draw.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/arc/lv_arc.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/arc/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/arc/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/bar/lv_bar.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/bar/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/bar/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/bar/../../misc/lv_anim.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/bar/../label/lv_label.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_types.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\font\lv_font.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\font\lv_symbol_def.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_text.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\draw\lv_draw.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/button/lv_button.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/button/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/button/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/buttonmatrix/lv_buttonmatrix.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/lv_calendar.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/../buttonmatrix/lv_buttonmatrix.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/lv_calendar_header_arrow.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/lv_calendar_header_dropdown.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/lv_calendar_chinese.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/lv_calendar.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/canvas/lv_canvas.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/canvas/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/canvas/../image/lv_image.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/canvas/../../draw/lv_draw_image.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/chart/lv_chart.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/chart/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/chart/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/checkbox/lv_checkbox.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/checkbox/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/checkbox/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/dropdown/lv_dropdown.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/dropdown/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/dropdown/../label/lv_label.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/image/lv_image.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/imagebutton/lv_imagebutton.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/keyboard/lv_keyboard.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/keyboard/../buttonmatrix/lv_buttonmatrix.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/label/lv_label.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/led/lv_led.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/led/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/line/lv_line.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/line/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/list/lv_list.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/list/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/lottie/lv_lottie.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/lottie/../../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/menu/lv_menu.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/menu/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/msgbox/lv_msgbox.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/msgbox/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/roller/lv_roller.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/roller/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/roller/../label/lv_label.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/scale/lv_scale.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/scale/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/scale/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/scale/../line/lv_line.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/scale/../image/lv_image.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/slider/lv_slider.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/slider/../bar/lv_bar.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/span/lv_span.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/span/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/span/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/spinbox/lv_spinbox.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/spinbox/../textarea/lv_textarea.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/spinbox/../textarea/../label/lv_label.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/spinner/lv_spinner.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/spinner/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/switch/lv_switch.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/switch/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/switch/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/table/lv_table.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/table/../label/lv_label.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tabview/lv_tabview.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tabview/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tabview/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/textarea/lv_textarea.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tileview/lv_tileview.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tileview/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/win/lv_win.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/win/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/win/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/others/snapshot/lv_snapshot.h \
+ .pio/libdeps/denky32/lvgl/src/others/snapshot/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/others/sysmon/lv_sysmon.h \
+ .pio/libdeps/denky32/lvgl/src/others/sysmon/../../misc/lv_timer.h \
+ .pio/libdeps/denky32/lvgl/src/others/sysmon/../../others/observer/lv_observer.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/others/monkey/lv_monkey.h \
+ .pio/libdeps/denky32/lvgl/src/others/monkey/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/others/monkey/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/others/gridnav/lv_gridnav.h \
+ .pio/libdeps/denky32/lvgl/src/others/gridnav/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/others/fragment/lv_fragment.h \
+ .pio/libdeps/denky32/lvgl/src/others/fragment/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/others/imgfont/lv_imgfont.h \
+ .pio/libdeps/denky32/lvgl/src/others/imgfont/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/others/imgfont/../../font/lv_font.h \
+ .pio/libdeps/denky32/lvgl/src/others/observer/lv_observer.h \
+ .pio/libdeps/denky32/lvgl/src/others/ime/lv_ime_pinyin.h \
+ .pio/libdeps/denky32/lvgl/src/others/ime/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/others/ime/../../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/others/file_explorer/lv_file_explorer.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/libs/barcode/lv_barcode.h \
+ .pio/libdeps/denky32/lvgl/src/libs/barcode/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/barcode/../../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/libs/barcode/../../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/libs/barcode/../../widgets/canvas/lv_canvas.h \
+ .pio/libdeps/denky32/lvgl/src/libs/bin_decoder/lv_bin_decoder.h \
+ .pio/libdeps/denky32/lvgl/src/libs/bin_decoder/../../draw/lv_image_decoder.h \
+ .pio/libdeps/denky32/lvgl/src/libs/bmp/lv_bmp.h \
+ .pio/libdeps/denky32/lvgl/src/libs/bmp/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/rle/lv_rle.h \
+ .pio/libdeps/denky32/lvgl/src/libs/rle/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/fsdrv/lv_fsdrv.h \
+ .pio/libdeps/denky32/lvgl/src/libs/fsdrv/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/lodepng/lv_lodepng.h \
+ .pio/libdeps/denky32/lvgl/src/libs/lodepng/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/libpng/lv_libpng.h \
+ .pio/libdeps/denky32/lvgl/src/libs/libpng/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/lv_gif.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/../../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/../../draw/lv_draw_buf.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/../../widgets/image/lv_image.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/../../core/lv_obj_class.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/lv_qrcode.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/../../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/../../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/../../widgets/canvas/lv_canvas.h \
+ .pio/libdeps/denky32/lvgl/src/libs/tjpgd/lv_tjpgd.h \
+ .pio/libdeps/denky32/lvgl/src/libs/libjpeg_turbo/lv_libjpeg_turbo.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/freetype/lv_freetype.h \
+ .pio/libdeps/denky32/lvgl/src/libs/freetype/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/freetype/../../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/libs/freetype/../../misc/lv_event.h \
+ .pio/libdeps/denky32/lvgl/src/libs/rlottie/lv_rlottie.h \
+ .pio/libdeps/denky32/lvgl/src/libs/rlottie/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/ffmpeg/lv_ffmpeg.h \
+ .pio/libdeps/denky32/lvgl/src/libs/ffmpeg/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/libs/tiny_ttf/lv_tiny_ttf.h \
+ .pio/libdeps/denky32/lvgl/src/libs/tiny_ttf/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/layouts/lv_layout.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_buf.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_vector.h \
+ .pio/libdeps/denky32/lvgl/src/draw/../misc/lv_array.h \
+ .pio/libdeps/denky32/lvgl/src/draw/../misc/lv_matrix.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_image.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/lv_draw_sw.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../lv_draw.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../../misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../../osal/lv_os.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../lv_draw_vector.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../lv_draw_triangle.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../lv_draw_rect.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../lv_draw_label.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../lv_draw_image.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../lv_draw_line.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/../lv_draw_arc.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/lv_draw_sw_blend.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/../lv_draw_sw_mask.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/../../../misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/../../../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/../../../misc/lv_math.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/../../../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/../../../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/../../../misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/../../../misc/lv_style.h \
+ .pio/libdeps/denky32/lvgl/src/themes/lv_theme.h \
+ .pio/libdeps/denky32/lvgl/src/themes/../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/themes/default/lv_theme_default.h \
+ .pio/libdeps/denky32/lvgl/src/themes/default/../lv_theme.h \
+ .pio/libdeps/denky32/lvgl/src/themes/mono/lv_theme_mono.h \
+ .pio/libdeps/denky32/lvgl/src/themes/mono/../lv_theme.h \
+ .pio/libdeps/denky32/lvgl/src/themes/simple/lv_theme_simple.h \
+ .pio/libdeps/denky32/lvgl/src/themes/simple/../lv_theme.h \
+ .pio/libdeps/denky32/lvgl/src/themes/simple/../../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/lv_drivers.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/sdl/lv_sdl_window.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/sdl/../../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/sdl/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/sdl/lv_sdl_mouse.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/sdl/lv_sdl_window.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/sdl/lv_sdl_mousewheel.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/sdl/lv_sdl_keyboard.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/x11/lv_x11.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/x11/../../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/x11/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/display/drm/lv_linux_drm.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\display\lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/display/fb/lv_linux_fbdev.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\display\lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/display/tft_espi/lv_tft_espi.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\display\lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/nuttx/lv_nuttx_entry.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/nuttx/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/nuttx/../../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/nuttx/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/nuttx/lv_nuttx_fbdev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/nuttx/lv_nuttx_touchscreen.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/nuttx/lv_nuttx_lcd.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/nuttx/lv_nuttx_libuv.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/evdev/lv_evdev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/evdev/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/libinput/lv_libinput.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/libinput/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/windows/lv_windows_input.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/windows/../../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/windows/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/windows/lv_windows_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/glfw/lv_glfw_window.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/glfw/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/glfw/lv_opengles_texture.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/glfw/lv_opengles_driver.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/qnx/lv_qnx.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/qnx/../../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/qnx/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/wayland/lv_wayland.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/wayland/../../display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/wayland/../../indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/lv_api_map_v8.h \
+ .pio/libdeps/denky32/lvgl/src/lv_api_map_v9_0.h \
+ .pio/libdeps/denky32/lvgl/src/lv_api_map_v9_1.h \
+ .pio/libdeps/denky32/lvgl/src/lvgl_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_global.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/lv_draw_sw.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_color_op.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_ll.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_log.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_timer.h \
+ .pio/libdeps/denky32/lvgl/src/core/../osal/lv_os.h \
+ .pio/libdeps/denky32/lvgl/src/core/../others/sysmon/lv_sysmon.h \
+ .pio/libdeps/denky32/lvgl/src/core/../stdlib/builtin/lv_tlsf.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/core/../tick/lv_tick.h \
+ .pio/libdeps/denky32/lvgl/src/core/../layouts/lv_layout.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_timer_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_timer.h \
+ .pio/libdeps/denky32/lvgl/src/core/../misc/lv_anim_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../tick/lv_tick_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../tick/lv_tick.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_buf_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/lv_draw_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/lv_draw_sw_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/lv_draw_sw.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/../lv_draw_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/lv_draw_sw_mask_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../draw/sw/lv_draw_sw_mask.h \
+ .pio/libdeps/denky32/lvgl/src/core/../stdlib/builtin/lv_tlsf_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../others/sysmon/lv_sysmon_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../others/sysmon/lv_sysmon.h \
+ .pio/libdeps/denky32/lvgl/src/core/../layouts/lv_layout_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/../layouts/lv_layout.h \
+ .pio/libdeps/denky32/lvgl/src/display/lv_display_private.h \
+ .pio/libdeps/denky32/lvgl/src/display/../misc/lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/display/../core/lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/display/../draw/lv_draw.h \
+ .pio/libdeps/denky32/lvgl/src/display/lv_display.h \
+ .pio/libdeps/denky32/lvgl/src/indev/lv_indev_private.h \
+ .pio/libdeps/denky32/lvgl/src/indev/lv_indev.h \
+ .pio/libdeps/denky32/lvgl/src/indev/../misc/lv_anim.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_text_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_text.h \
+ .pio/libdeps/denky32/lvgl/src/misc/cache/lv_cache_entry_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/cache/../lv_types.h \
+ .pio/libdeps/denky32/lvgl/src/misc/cache/../../osal/lv_os.h \
+ .pio/libdeps/denky32/lvgl/src/misc/cache/../lv_profiler.h \
+ .pio/libdeps/denky32/lvgl/src/misc/cache/lv_cache_private.h \
+ .pio/libdeps/denky32/lvgl/src/layouts/lv_layout_private.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/lv_mem_private.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/lv_mem.h \
+ .pio/libdeps/denky32/lvgl/src/others/file_explorer/lv_file_explorer_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj.h \
+ .pio/libdeps/denky32/lvgl/src/others/file_explorer/lv_file_explorer.h \
+ .pio/libdeps/denky32/lvgl/src/others/sysmon/lv_sysmon_private.h \
+ .pio/libdeps/denky32/lvgl/src/others/monkey/lv_monkey_private.h \
+ .pio/libdeps/denky32/lvgl/src/others/monkey/lv_monkey.h \
+ .pio/libdeps/denky32/lvgl/src/others/ime/lv_ime_pinyin_private.h \
+ .pio/libdeps/denky32/lvgl/src/others/ime/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/others/ime/lv_ime_pinyin.h \
+ .pio/libdeps/denky32/lvgl/src/others/fragment/lv_fragment_private.h \
+ .pio/libdeps/denky32/lvgl/src/others/fragment/lv_fragment.h \
+ .pio/libdeps/denky32/lvgl/src/others/observer/lv_observer_private.h \
+ .pio/libdeps/denky32/lvgl/src/others/observer/lv_observer.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/lv_qrcode_private.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/../../widgets/canvas/lv_canvas_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\widgets\image\lv_image_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\widgets\image\lv_image.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/../../widgets/canvas/lv_canvas.h \
+ .pio/libdeps/denky32/lvgl/src/libs/qrcode/lv_qrcode.h \
+ .pio/libdeps/denky32/lvgl/src/libs/barcode/lv_barcode_private.h \
+ .pio/libdeps/denky32/lvgl/src/libs/barcode/../../widgets/canvas/lv_canvas_private.h \
+ .pio/libdeps/denky32/lvgl/src/libs/barcode/lv_barcode.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/lv_gif_private.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/../../widgets/image/lv_image_private.h \
+ .pio/libdeps/denky32/lvgl/src/libs/gif/lv_gif.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_triangle_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_triangle.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_rect_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_rect.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_image_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_image_decoder_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_image_decoder.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_label_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_label.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_vector_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_vector.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_buf_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_mask_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw_mask.h \
+ .pio/libdeps/denky32/lvgl/src/draw/../misc/lv_color.h \
+ .pio/libdeps/denky32/lvgl/src/draw/../misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/draw/../misc/lv_style.h \
+ .pio/libdeps/denky32/lvgl/src/draw/lv_draw.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/lv_draw_sw_gradient_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/lv_draw_sw_gradient.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/lv_draw_sw_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/lv_draw_sw_mask_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/lv_draw_sw_blend_private.h \
+ .pio/libdeps/denky32/lvgl/src/draw/sw/blend/lv_draw_sw_blend.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/libinput/lv_xkb_private.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/libinput/lv_xkb.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/libinput/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/libinput/lv_libinput_private.h \
+ .pio/libdeps/denky32/lvgl/src/drivers/libinput/lv_libinput.h \
+ .pio/libdeps/denky32/lvgl/src/font/lv_font_fmt_txt_private.h \
+ .pio/libdeps/denky32/lvgl/src/font/lv_font_fmt_txt.h \
+ .pio/libdeps/denky32/lvgl/src/themes/lv_theme_private.h \
+ .pio/libdeps/denky32/lvgl/src/themes/lv_theme.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_refr_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_refr.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_style_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_scroll_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_draw_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_class_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_group_private.h \
+ .pio/libdeps/denky32/lvgl/src/core/lv_obj_event_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_timer_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_area_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_area.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_fs_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_fs.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_profiler_builtin_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_profiler_builtin.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_event_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_event.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_bidi_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_bidi.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_rb_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_rb.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_style_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_style.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_color_op_private.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_color_op.h \
+ .pio/libdeps/denky32/lvgl/src/misc/lv_anim_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/msgbox/lv_msgbox_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/msgbox/lv_msgbox.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/msgbox/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/buttonmatrix/lv_buttonmatrix_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/buttonmatrix/lv_buttonmatrix.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/slider/lv_slider_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/slider/../bar/lv_bar_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/slider/../bar/lv_bar.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/slider/lv_slider.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/switch/lv_switch_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/switch/lv_switch.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/switch/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/lv_calendar_chinese_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/lv_calendar_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/calendar/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/imagebutton/lv_imagebutton_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/imagebutton/lv_imagebutton.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\core\lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/bar/lv_bar_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/image/lv_image_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/textarea/lv_textarea_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/textarea/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/textarea/lv_textarea.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/table/lv_table_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/table/lv_table.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/table/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/checkbox/lv_checkbox_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/checkbox/lv_checkbox.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/checkbox/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/roller/lv_roller_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/roller/lv_roller.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/roller/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/win/lv_win_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/win/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/win/lv_win.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/keyboard/lv_keyboard_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/keyboard/../buttonmatrix/lv_buttonmatrix_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/keyboard/lv_keyboard.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/line/lv_line_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/line/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/line/lv_line.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/animimage/lv_animimage_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/animimage/../image/lv_image_private.h \
+ c:\dev\cyd\ button\ test\.pio\libdeps\denky32\lvgl\src\misc\lv_anim_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/animimage/lv_animimage.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/dropdown/lv_dropdown_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/dropdown/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/dropdown/lv_dropdown.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/menu/lv_menu_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/menu/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/menu/lv_menu.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/chart/lv_chart_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/chart/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/chart/lv_chart.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/button/lv_button_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/button/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/button/lv_button.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/scale/lv_scale_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/scale/lv_scale.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/scale/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/led/lv_led_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/led/lv_led.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/led/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/arc/lv_arc_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/arc/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/arc/lv_arc.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tileview/lv_tileview_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tileview/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tileview/lv_tileview.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/spinbox/lv_spinbox_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/spinbox/../textarea/lv_textarea_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/spinbox/lv_spinbox.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/span/lv_span_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/span/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/span/lv_span.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/label/lv_label_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/label/../../draw/lv_draw_label_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/label/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/label/lv_label.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/canvas/lv_canvas_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tabview/lv_tabview_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tabview/../../core/lv_obj_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/tabview/lv_tabview.h \
+ .pio/libdeps/denky32/lvgl/src/tick/lv_tick_private.h \
+ .pio/libdeps/denky32/lvgl/src/stdlib/builtin/lv_tlsf_private.h \
+ .pio/libdeps/denky32/lvgl/src/libs/rlottie/lv_rlottie_private.h \
+ .pio/libdeps/denky32/lvgl/src/libs/rlottie/lv_rlottie.h \
+ .pio/libdeps/denky32/lvgl/src/libs/ffmpeg/lv_ffmpeg_private.h \
+ .pio/libdeps/denky32/lvgl/src/libs/ffmpeg/lv_ffmpeg.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/lottie/lv_lottie_private.h \
+ .pio/libdeps/denky32/lvgl/src/widgets/lottie/../../lv_conf_internal.h \
+ .pio/libdeps/denky32/lvgl/src/osal/lv_os_private.h
